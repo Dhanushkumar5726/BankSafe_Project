@@ -1,0 +1,29 @@
+package com.edutech.progressive.dao;
+
+import java.sql.SQLException;
+import java.util.List;
+
+import com.edutech.progressive.dto.CustomerAccountInfo;
+import com.edutech.progressive.entity.Customers;
+
+public class CustomerDAOImpl {
+    public List<Customers> getAllCustomers() throws SQLException{
+        return null;
+    }
+    public Customers getCustomerById(int customer_id) throws SQLException{
+        return null;
+    }
+    public int addCustomer(Customers customers)throws SQLException{
+        return -1;
+    }
+    public void updateAccount(Customers customers)throws SQLException{
+
+    }
+    public void deleteAccount(Customers customers) throws SQLException{
+
+    }
+    public CustomerAccountInfo gCustomerAccountInfo(int customerId)throws SQLException{
+        return null;
+    }
+
+}
